@@ -1,0 +1,6 @@
+{
+  "name": "Comso Hack — Keptwork",
+  "description": "CLI tool (Keptwork) foundation for finding lost Git work, rehearsing fixes on isolated copies, and applying them safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
